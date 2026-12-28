@@ -4,5 +4,11 @@
   "tipo": "semanal",
   "fecha": "2026-12-28",
   "archivo": "informes/2026-12-28-semanal-1e3ca8a39a.bin"
+ },
+ {
+  "id": "2026-11-mensual",
+  "tipo": "mensual",
+  "fecha": "2026-11",
+  "archivo": "informes/2026-11-mensual-7c6b4d3ddc.bin"
  }
 ]
