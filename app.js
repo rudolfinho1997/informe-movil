@@ -69,7 +69,7 @@ async function ver() {
       cerrar();
       pedirClave("Esa clave no abre los informes. Copia de nuevo la del enlace.");
     } else {
-      $("aviso").textContent = "Este informe no está guardado en el móvil. Conéctate a internet y vuelve a abrirlo.";
+      $("aviso").textContent = "Este informe no está guardado en este dispositivo. Conéctate a internet y vuelve a abrirlo.";
     }
   }
 }
@@ -96,7 +96,7 @@ async function cargar() {
     pintar();
     $("estado").textContent = !informes.length ? "Todavía no hay informes. El primero llegará el próximo lunes."
       : navigator.onLine ? "El semanal llega los lunes y el mensual, el día 1."
-      : "Sin conexión: ves los informes guardados en el móvil.";
+      : "Sin conexión: ves los informes guardados en este dispositivo.";
     navigator.serviceWorker?.ready.then(s => s.active.postMessage(informes.map(i => i.archivo)));
   } catch {
     $("estado").textContent = "No se ha podido cargar la lista. Conéctate a internet y vuelve a abrir la aplicación.";
