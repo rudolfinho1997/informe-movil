@@ -1,5 +1,11 @@
 [
  {
+  "id": "2026-12-mensual",
+  "tipo": "mensual",
+  "fecha": "2026-12",
+  "archivo": "informes/2026-12-mensual-1a0985b7f9.bin"
+ },
+ {
   "id": "2026-12-28-semanal",
   "tipo": "semanal",
   "fecha": "2026-12-28",
